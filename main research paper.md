@@ -1,5 +1,20 @@
-  
-The internet has changed since its inception in the 1960s, at the time its potential capabilities were only theorized by computer scientists involved in its development. By the 21st century however, the internet has evolved into a world wide network used by millions across the world, both in public areas such as school or work, and in private spaces. Among those who benefited the most from this are corporations, especially ones who run social media, where they manage millions, if not billions of user data. But this evolution also brings its own problems, as cybercrime has become a huge issue, with the threat of data breaches being a common issue faced by companies as time goes on, some of which takes advantage of clear vulnerabilities in a corporation’s network. Adding to the problem is how a user’s data is used by a corporation, considering they have been known to sell user data. The 2020s and the advent of A.I and what an A.I model will do with a person’s data only adds to worries of how protected data is in the modern age. As a result of all of these factors, despite current cybersecurity efforts to defend against breaches, the safety of data across the world is flawed primarily because of corporate actions involving user data, and their flawed efforts to avoid breaches have resulted in ethical concerns from users. 
+# Abstract
+Within the past couple of years, the internet has evolved since it was first planned out in the 1960s, with it undergoing increasingly rapid development by the time of the 21st century, where it has been used worldwide by many people, including corportations. 
+
+However, because of this rapid development, this has lead to oversights of varying sizes, which has lead to data breaches from various companies that do work involving data of some kind, among them being social media corporations. 
+Along with the issue of data breaches, corporations also have been known to freely sell data from users, which has only increased the worries from users in regards on whether if how safe their data is, and with the rise of artificial intelligence in the 2020s and the worries of what data the A.I models hold only adds more questions to the already prevailant issue. 
+On the other hand, the lack of action would only let the issue of online safety grow worse overtime, so some believe that the laws should be strict for the protection of everyone on the internet, especially for the most vulnerable.
+
+What this paper aims to do is understand how safe users of the Internet are with in the 21st century, what should be done to protect users, and whether, if at all there should be stricter laws placed.   
+
+# Intro
+
+The internet has changed since its inception in the 1960s, at the time its potential capabilities were only theorized by computer scientists involved in its development. 
+By the 21st century however, the internet has evolved into a world wide network used by millions across the world, both in public areas such as school or work, and in private spaces. 
+Among those who benefited the most from this are corporations, especially ones who run social media, where they manage millions, if not billions of user data. But this evolution also brings its own problems, as cybercrime has become a huge issue, with the threat of data breaches being a common issue faced by companies as time goes on, some of which takes advantage of clear vulnerabilities in a corporation’s network. 
+Adding to the problem is how a user’s data is used by a corporation, considering they have been known to sell user data. 
+The 2020s and the advent of A.I and what an A.I model will do with a person’s data only adds to worries of how protected data is in the modern age. 
+As a result of all of these factors, despite current cybersecurity efforts to defend against breaches, the safety of data across the world is flawed primarily because of corporate actions involving user data, and their flawed efforts to avoid breaches have resulted in ethical concerns from users. 
 
 ### Current Data Protections in Place
 

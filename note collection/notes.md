@@ -1,6 +1,7 @@
 # Overview
 
-This set of notes represents how companies like Facebook use their userdata for their own needs, and the use of A.I and it's own flaws and how it can be taken advantage of during a data breach because of the sites security issues, which only leads to their users distrusting the site they use and becoming less willing to share information.
+
+This set of notes represents how companies like Facebook use their user data for their own needs, mostly without consent from the user. In addition to this, to gain this data, they rely on tactics such as creating ambiguous privacy polices that omit how far the amount of data the website collects from the user, and count on them not having a complete understand of what data is being collected as well as how it affects the types of advertising users will receive, which includes data shared with other apps a company owns, such as WhatsApp sharing data with Facebook as result of a change in private policy. Because of these methods, social media companies have made huge profits from that the data that they have shared with ad companies. Another factor to this is the integration of A.I with social media sites during the A.I boom, which has brought a new avenue with how personal data is used through creating algorithms that recommend content based on the users preferences. But this is flawed as well given that it is unknown to users how their data is used and stored and stored by the company, how secure the A.I model is when gathering data, if there are restrictions on what it can do on the site, and how it can be taken advantage of during a data breach because of the site's security issues, especially when the A.i models continue to improve as time continues to go on. As a result, their users will distrust the site they use and becoming less willing to share information in their accounts because the companies lack of sincerity of how they use their data, along with the amount of breaches that have occurred against the site, to the point where they try to avoid using any key features of a social media site that requires them to use their personal information such as an online shop within the site. This distrust also includes the government, as while users believe that the government can protect their data through laws being passed, they also believe that the government will use their data to gain their personal information without their consent if they believe it is necessary
 
 
 # Note # 1
@@ -63,7 +64,7 @@ Along with end-to-end encryption, even the basic measures like merely omitting i
 Keywords: encryption, security, protection
 # Note # 7
 
-### WhatsApp ata Sharing
+### WhatsApp Changing Data Sharing
 
 "This year, WhatsApp introduced a new privacy policy that was essentially mandatory for the users to accept. This policy no longer gives the users the choice of opting out of sharing information with the parent company, Facebook."(Talwar et al, 2022)
 
