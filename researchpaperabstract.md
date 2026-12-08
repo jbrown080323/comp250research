@@ -8,6 +8,5 @@ What this paper aims to do is understand how safe users of the Internet are with
 *rewrite later, to focus on data protection
 # Questions  
 
-* What should be a proper responce in improving safety online?
-* Should online safety come at the cost of loss of online privacy?
-* How has the expansion of A.I into the internet affected the landscape of online safety and privacy? 
+* How safe is user data under the control of corporations? How has that changed with A.I involved
+
