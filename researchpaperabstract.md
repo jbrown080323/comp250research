@@ -1,11 +1,9 @@
-Within the past couple of years, the internet has evolved since it was first planned out in the 1960s, with it undergoing increasingly rapid development by the time of the 21st century, where it has been used worldwide by many people, including corportations. 
+Within the past couple of years, the internet has evolved since it was first planned out in the 1960s, with it undergoing increasingly rapid development by the time of the 21st century, where it has been used worldwide by many people, including corporations. 
 
-However, because of this rapid development, this has lead to oversights of varying sizes, which has lead to data breaches from various companies that do work involving data of some kind, among them being social media corporations. 
-Along with the issue of data breaches, corporations also have been known to freely sell data from users, which has only increased the worries from users in regards on whether if how safe their data is, and with the rise of artificial intelligence in the 2020s and the worries of what data the A.I models hold only adds more questions to the already prevailant issue. 
-On the other hand, the lack of action would only let the issue of online safety grow worse overtime, so some believe that the laws should be strict for the protection of everyone on the internet, especially for the most vulnerable.
+However, because of this rapid development, this has led to oversights of varying sizes in security, which have been taken advantage of by hackers towards various companies that do work involving data of some kind, among them being social media corporations. Along with the issue of data breaches, social media corporations also have been known to freely sell data from their users, which has only increased the worries from users in regards on whether if their data is safe, and with the rise of artificial intelligence in the 2020s and the worries of what data the A.I models hold as they are collecting data on users only adds more questions to the already prevalent issue, including how trustworthy they are when handling user data.
 
-What this paper aims to do is understand how safe users of the Internet are with in the 21st century, what should be done to protect users, and whether, if at all there should be stricter laws placed.   
-*rewrite later, to focus on data protection
+ What this paper aims to do is understand how safe users of the Internet are within the 21st century, what should be done to protect users, and whether, if at all there should be stricter laws placed.
+
 # Questions  
 
 * How safe is user data under the control of corporations? How has that changed with A.I involved
