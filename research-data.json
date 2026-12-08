@@ -1,0 +1,304 @@
+[
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/7MV5GCZA",
+		"type": "paper-conference",
+		"abstract": "Privacy concerns are identified as one of the main factors that have a negative impact on Internet users' online behaviour. Often, Internet users do not have confidence that a web site will ensure their privacy either in collection nor in future usage of their personal information. In this article we propose a categorization of factors that can influence users' privacy perception during their online activity. Furthermore, we report on a research model for Internet users' privacy perception, and a pilot study performed among online shopping/Internet banking users.",
+		"container-title": "Proceedings of the ITI 2011, 33rd International Conference on Information Technology Interfaces",
+		"ISSN": "1330-1012",
+		"page": "227-232",
+		"title": "Factors that influence Internet users' privacy perception",
+		"author": [
+			{
+				"family": "Mekovec",
+				"given": "Renata"
+			},
+			{
+				"family": "Vrček",
+				"given": "Neven"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2011",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/42TQBLBY",
+		"type": "paper-conference",
+		"container-title": "2025 IEEE DELCON - International Conference on Recent Smart Technologies in Engineering for Sustainable Development",
+		"DOI": "10.1109/DELCON68055.2025.11399864",
+		"page": "1-5",
+		"title": "A Relative Assessment of Data Privacy Standards in AI Personalization of Media Platforms",
+		"author": [
+			{
+				"family": "Chopra",
+				"given": "Ayushi"
+			},
+			{
+				"family": "Gupta",
+				"given": "Jyoti"
+			},
+			{
+				"family": "Bhatia",
+				"given": "Vanshika"
+			},
+			{
+				"family": "Wason",
+				"given": "Ritika"
+			},
+			{
+				"family": "Tripathi",
+				"given": "Sheel Nidhi"
+			},
+			{
+				"family": "Basera",
+				"given": "Jagriti"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2025"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/F6S8Q6W5",
+		"type": "paper-conference",
+		"abstract": "The rapid development of the Internet has brought great convenience to users, but it also brought a lot of troubles to the users' information privacy exposure. This study selects the basic information of 300 users on FACEBOOK social media to cluster analysis. The data sets of users are divided into five groups by experiment, and the clustering results are classified and then discussed. By the analysis of the basic information of the users, the risk factors of the users' basic information exposure are searched. At last, this study provides users with substantive recommendations for the healthy development of social media.",
+		"container-title": "2017 International Conference on Machine Learning and Cybernetics (ICMLC)",
+		"DOI": "10.1109/ICMLC.2017.8108976",
+		"ISSN": "2160-1348",
+		"page": "575-580",
+		"title": "Users privacy exposure protection on social media",
+		"volume": "2",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Yan"
+			},
+			{
+				"family": "Liu",
+				"given": "Chia-Ming"
+			},
+			{
+				"family": "Chen",
+				"given": "Rung-Ching"
+			},
+			{
+				"family": "Wang",
+				"given": "Shu-Yi"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2017",
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/UZ827PP2",
+		"type": "paper-conference",
+		"abstract": "The motive behind this research paper is to outline recently introduced social media encryption policies and the impact that they will have on user privacy. With close to no Data Protection Laws in the country, all social media platforms pose a threat to one's privacy. The various new privacy policies that have been put in place across different social media platforms, tend to take away the user's choice on whether they want their data shared with other social media apps or no. Seeing how WhatsApp, Facebook and Instagram are all Facebook owned, any data shared across one platform crosses over with the database of another, regardless of whether you have an account or not, completely taking away from the concept of consensual sharing of data. This paper will further discuss how the nature of encryption in India will significantly affect India's newly recognised fundamental right, the Right to Privacy. Various policy developments bring in various user violation concerns and that will be the focus of this research paper.",
+		"container-title": "2022 10th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)",
+		"DOI": "10.1109/ICRITO56286.2022.9964730",
+		"page": "1-4",
+		"title": "Encryption Policies of Social Media Apps and Its Effect on User's Privacy",
+		"author": [
+			{
+				"family": "Talwar",
+				"given": "Akshit"
+			},
+			{
+				"family": "Chaudhary",
+				"given": "Alka"
+			},
+			{
+				"family": "Kumar",
+				"given": "Anil"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/VHI54CKJ",
+		"type": "article-journal",
+		"abstract": "The Internet might never have developed into a free and open forum in the US countries and many other democracies if users weren't guaranteed at least some level of anonymity. However, under the current legal framework used by most courts, that anonymity is elusive for many types of online behavior. California's new approach to anonymity recognizes the longstanding need for privacy that's fundamental to online life. Courts in the US and other nations can and should learn from California's approach and recognize anonymity as a fundamental right to privacy.",
+		"container-title": "IEEE Security & Privacy",
+		"DOI": "10.1109/MSP.2015.140",
+		"ISSN": "1558-4046",
+		"issue": "6",
+		"page": "66-70",
+		"title": "A New Legal Framework for Online Anonymity: California's Privacy-Based Approach",
+		"volume": "13",
+		"author": [
+			{
+				"family": "Kosseff",
+				"given": "Jeff"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/UL56CNPH",
+		"type": "paper-conference",
+		"abstract": "Cyber security is a matter of serious concern when we consider the enormity of data security violations that are occurring across the world. Countries are grappling with the problems faced by newer data security threats, each passing day. While protection of data of its citizens becomes prerogative of the State and the privacy of the information stored in these data, an issue of citizen's fundamental and basic right, it becomes imperative that the laws and regulations keep up with the demands for greater protection. This paper analyses the existing laws of the European Union, US, India and UAE and compare what aspects make each jurisdiction afford greater protection to data security issues.",
+		"container-title": "2020 11th International Conference on Computing, Communication and Networking Technologies (ICCCNT)",
+		"DOI": "10.1109/ICCCNT49239.2020.9225488",
+		"page": "1-5",
+		"title": "Legal Protection for Data Security: a Comparative Analysis of the Laws and Regulations of European Union, US, India and UAE",
+		"author": [
+			{
+				"family": "Sethu",
+				"given": "Sagee Geetha"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2020",
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/NNKIUZQ3",
+		"type": "paper-conference",
+		"abstract": "Facebook has become the most powerful online social network in recent years. The billions of users appreciate the ease of use and the various applications of the network. It is so pervasive in people's personal life that it is difficult to imagine life without Facebook. However, there have been a number of concerns with regards to privacy and security. The present study investigates the current use of Facebook in Mauritius and assesses the level of awareness of privacy and security among a selected sample of users. Data shows that literature is scarce in Mauritius though the island aspires to be the Cyber Island of the Indian Ocean. Thus, a large-scale study on the use of Facebook in Mauritius is required. A comprehensive questionnaire was designed to gauge the perception and to investigate privacy and security concerns. Results demonstrate that users in Mauritius blindly trust the network but are relatively concerned about the usage of their personal information. It is also a matter of serious concern that users have limited knowledge of the provisions of the Computer Misuse and Cybercrime Act (2003) which is one of the harshest in the world when it comes to misuse of computers. The paper proposes a number of recommendations which need to be applied urgently by online social networks and other stakeholders and the need for an explicit informed consent from users each time personal data is used.",
+		"container-title": "2015 International Conference on Computing, Communication and Security (ICCCS)",
+		"DOI": "10.1109/CCCS.2015.7374194",
+		"page": "1-7",
+		"title": "Do you know Big Brother is watching you on Facebook? A study of the level of awareness of privacy and security issues among a selected sample of Facebook users in Mauritius",
+		"author": [
+			{
+				"family": "Sohoraye",
+				"given": "Mrinal"
+			},
+			{
+				"family": "Gooria",
+				"given": "Vandanah"
+			},
+			{
+				"family": "Nundoo-Ghoorah",
+				"given": "Suniti"
+			},
+			{
+				"family": "Koonjal",
+				"given": "Premanand"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2015",
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/9RWU538Q",
+		"type": "paper-conference",
+		"abstract": "Social media has significantly altered the way we interact and connect. However, with unprecedented connectivity and information availability, significant challenges arise concerning data privacy, ethics, and transparency. The paper explores the intersection of data ethics and privacy within social media, particularly unclear privacy policies, biased algorithms, and the spread of misinformation. This paper not only explores these challenges but also examines emerging solutions such as Self-Sovereign Identity (SSI) and regulatory measures like GDPR. It emphasizes the need for clear consent, openness, and accountability from platform providers to protect user data and ensure fairness. The paper also explores how emerging technologies like SelfSovereign Identity (SSI) and Web3 can give users more control over their data, helping to reduce misuse. In addition, it discusses ethical challenges related to algorithmic decision-making and misinformation, proposing ways to detect and prevent harm. Lastly, the paper calls for a rethink of “Tech Ethics>” that is more focused on social welfare and redressing inequalities. Using a thorough and analytical approach, this paper aims to create a culture of privacy that encourages participation and supports stronger regulations to address data ethics issues in today's fastevolving digital landscape.",
+		"container-title": "2025 3rd International Conference on Inventive Computing and Informatics (ICICI)",
+		"DOI": "10.1109/ICICI65870.2025.11069689",
+		"page": "410-415",
+		"title": "Data Privacy and Ethics on Social Media Platforms",
+		"author": [
+			{
+				"family": "G",
+				"given": "Ramesh"
+			},
+			{
+				"family": "K M",
+				"given": "Kiran Raj"
+			},
+			{
+				"family": "Ankolekar",
+				"given": "Anagha"
+			},
+			{
+				"family": "Kamath",
+				"given": "G Prathamesh"
+			},
+			{
+				"family": "Naik",
+				"given": "Vaishnavi V"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/users/local/Qr3klCSG/items/WDRNS69S",
+		"type": "paper-conference",
+		"abstract": "Privacy is every person's right, which should be secured in every way. This right is conveyed deliberately in social media openly. While social media platforms like Facebook keep records from across the world of more than 2.3 billion individuals. In early April 2018, other parties stolen personal data from a million Indonesian Facebook users. Mark Zuckerberg, as a Founder and CEO of Facebook, admitted that other people had hacked and used personal data of the users that was on Facebook. Safety is the most crucial thing social media, as Facebook needs to fix in the future that is being neglected. Throughout our research, we will examine examples of how we can save oneself from the abuse of data insecurity. The main objective is to determine the problem we are facing due the loopholes related to online accessibility of data. In this paper, we are looking to find out the answers to some critical questions like, Why Social Media e.g. Will Facebook open their doors at no cost? If we click “delete” on Facebook, will our data really be stripped away? How does Facebook keep a record of our phone calls? How does Facebook know what it is you are searching on Google? Does Facebook have any future steps to protect against misuse of user data? Moreover, the answers confirm that those social media platforms infringe on the rights of users.",
+		"container-title": "2020 International Conference on Information Science and Communication Technology (ICISCT)",
+		"DOI": "10.1109/ICISCT49550.2020.9080055",
+		"page": "1-4",
+		"title": "Violation of User’s Privacy Rights by Facebook",
+		"author": [
+			{
+				"family": "Awan",
+				"given": "Samia Masood"
+			},
+			{
+				"family": "Waheed",
+				"given": "Urooj"
+			},
+			{
+				"family": "Khalid",
+				"given": "Yusra"
+			},
+			{
+				"family": "Khan",
+				"given": "Muhammad Ahsan"
+			},
+			{
+				"family": "Mansoor",
+				"given": "Yusra"
+			},
+			{
+				"family": "Rehman",
+				"given": "Syed Abdur"
+			}
+		],
+		"issued": {
+			"date-parts": [
+				[
+					"2020",
+					2
+				]
+			]
+		}
+	}
+]

@@ -1,3 +1,15 @@
+title: The Rise of the New Right
+
+author: Justin Brown
+
+bibliography: research-data.json
+
+csl: chicago-notes-bibliography.csl
+
+abstract: |
+
+
+
 # Abstract
 Within the past couple of years, the internet has evolved since it was first planned out in the 1960s, with it undergoing increasingly rapid development by the time of the 21st century, where it has been used worldwide by many people, including corporations. 
 
@@ -81,6 +93,7 @@ But this does have to be this way forever, as in order to progress from this sys
 Through an improvement on how technology ethics are approached when making laws, this can help many things that currently are a major issue in data security on social media, including proper consent being given from users to the companies on what exactly is being done with their data, and improved transparency with users for a better social media experience without a user worrying about their data too much.
 
 # Conclusion
+
 Data has become a very important aspect of the modern world, one that is becoming more important for the world as a whole with each passing year, with a huge profit  motive involved for corporations that are heavily involved in the handling of data across the internet. 
 But for users who use social media, data is something that holds their personal information whenever they use a website, and when that is violated in any way, whether it is through cyber-crime, or companies using their data as they see fit, users end up being affected the most whenever they. 
 It is important that users understand what they can do to protect their data on the internet, as depending on the person and their knowledge on the internet, they will be massively affected by a hacker or a group breaching a website through a variety of ways, including a security vulnerability, where a hacker can gain access to millions of users’personal data that is being held by a company, and  in the aftermath of a breach, the users are the ones that are hurt the most, while the companies are affected the least. With A.I becoming more widespread in the world recently, and showcasing what it can do with data collecting, it has become more important for users to be more vigilant now more than ever, and try and push for changes as that can be able to improve internet safety for the future.
